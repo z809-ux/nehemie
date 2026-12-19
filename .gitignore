@@ -1,0 +1,17 @@
+# Données personnelles (ne jamais push)
+data/
+logs/
+
+# Fichiers de configuration sensibles
+modules/telegram/config.sh
+.env
+
+# Fichiers système et éditeurs
+.DS_Store
+*.swp
+*.swo
+*~
+.nano/
+
+# Alias et config shell personnelle
+../.bashrc
