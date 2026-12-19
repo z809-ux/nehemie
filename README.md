@@ -2,68 +2,66 @@
 
 > *"Celui qui bâtit sa maison sur le roc..."*
 
-Néhémie est un tableau de bord en ligne de commande (CLI) conçu pour les bâtisseurs, les enseignants, les développeurs et les pères de famille qui veulent reprendre le contrôle de leur temps, de leurs finances et de leur énergie, **100% hors-ligne et respectueux de la vie privée**.
+Néhémie est un tableau de bord CLI (Command Line Interface) conçu pour les bâtisseurs, enseignants, développeurs et pères de famille qui veulent reprendre le contrôle de leur temps, finances et énergie. **100% hors-ligne, respectueux de la vie privée, propulsé par Termux + Telegram.**
 
-## ✨ Fonctionnalités
+## ✨ 15 Modules Actifs
 
 ### 🟢 Gestion Quotidienne
-- **Énergie & Objectifs** : Définir son intention du jour.
-- **Calendrier Intelligent** : Événements, rappels Telegram, récurrences (hebdo/mensuel).
-- **Gestion de l'Eau & Ressources** : Suivi précis des tâches ménagères.
+| Module | Icône | Description |
+|--------|-------|-------------|
+| Énergie & Objectifs | 🔋 | Définir son intention du jour |
+| Calendrier | 📅 | Événements, récurrences, vue semaine |
+| Gestion de l'Eau | 💧 | Suivi des tâches ménagères |
 
 ### 💰 Finance & Budget
-- **Suivi des dépenses** par catégorie.
-- **Budget mensuel** avec barre de progression ASCII.
-- **Alertes Telegram** automatiques en cas de dépassement.
-- **Export CSV** téléchargeable via le bot.
+| Module | Icône | Description |
+|--------|-------|-------------|
+| Gestion Financière | 💰 | Dépenses par catégorie, budget mensuel |
+| Bilan & Évolution | 📊 | Stats 7/30j, export CSV, rapports |
 
 ### 💻 Développement & Productivité
-- **Mode Focus (Pomodoro)** : Sessions de travail concentré avec stats.
-- **Workspace Dev** : Checklist et suivi des sessions de code (optimisé pour les environnements précaires).
-- **Drop** : Capture rapide de notes, liens et snippets, prêts à être synchronisés.
+| Module | Icône | Description |
+|--------|-------|-------------|
+| Labo Tech | 💻 | Veille & prototypage (mode vacances) |
+| Mode Focus | 🎯 | Sessions Pomodoro avec stats |
+| Workspace Dev | 💻 | Checklist + suivi sessions chez l'ami |
+| Drop | 📥 | Capture rapide vers GitHub |
+| Presse-papiers | 📋 | Push/Pull via Telegram |
+| Cheatsheet | 💡 | Base de snippets hors-ligne |
 
 ### 🕊️ Bien-être & Suivi
-- **Journal du soir** : Victoires, gratitude et lâcher-prise.
-- **Bilan & Évolution** : Statistiques sur 7 et 30 jours, rapports Telegram.
+| Module | Icône | Description |
+|--------|-------|-------------|
+| Journal du soir | 🕊️ | Victoires, gratitude, lâcher-prise |
+| Habitudes RPG | 🎮 | Gamification avec XP, niveaux, séries |
+| Configuration Telegram | 📱 | Bot personnel + notifications |
+| Préparation de cours | 📝 | Fiches pédagogiques (mode école) |
 
-## 🛠️ Installation
+## 🚀 Installation en 1 commande
 
-### Prérequis
-- Un téléphone Android avec **Termux** installé.
-- L'application **Termux:API** (pour les notifications Android).
-- Un compte **Telegram** (pour le bot).
-
-### Setup rapide
 ```bash
-# Cloner le projet (exemple)
-git clone https://github.com/TON_USERNAME/nehemie.git
-cd nehemie
-
-# Rendre le lanceur exécutable
-chmod +x nehemie.sh
-
-# Ajouter l'alias
-echo "alias nehemie='bash ~/nehemie/nehemie.sh'" >> ~/.bashrc
-source ~/.bashrc
+bash -c "$(curl -fsSL https://raw.githubusercontent.com/z809-ux/nehemie/main/install.sh)"
 ```
 
+## 🛠️ Prérequis
+- Android + [Termux](https://termux.dev/)
+- [Termux:API](https://f-droid.org/packages/com.termux.api/) (notifications)
+- Compte Telegram (pour le bot)
+
 ## 🤖 Configuration du Bot Telegram
-1. Crée un bot via [@BotFather](https://t.me/BotFather).
-2. Lance \`nehemie\` et va dans **📱 Configuration Telegram**.
-3. Suis les instructions pour lier ton token et ton Chat ID.
+1. Crée un bot via [@BotFather](https://t.me/BotFather)
+2. Lance `nehemie` → **📱 Configuration Telegram**
+3. Suis les instructions
 
 ## 🏗️ Architecture
-Le projet est modulaire. Chaque fonctionnalité est un module indépendant dans \`modules/\`, communiquant via un core centralisé (\`core/\`).
-\`\`\`
 nehemie/
-├── core/          (Moteur, DB, UI)
-├── modules/       (Fonctionnalités)
-├── data/          (Base de données locale - ignorée par Git)
-└── nehemie.sh     (Lanceur)
-\`\`\`
+├── core/           # Moteur (config, db, ui, modules)
+├── modules/        # 15 modules indépendants
+├── data/           # Base locale (ignorée par Git)
+└── nehemie.sh      # Lanceur
 
-## 🤝 Contribution
-Les pull requests sont les bienvenues ! N'hésite pas à ouvrir une issue pour suggérer une amélioration.
+## 📜 Licence
+MIT - Fais-en ce que tu veux, bâtis avec.
 
 ---
-*Fait avec ❤️ et beaucoup de café (ou de thé) par un bâtisseur qui n'abandonne jamais.*
+*Construit avec ❤️ sur un téléphone Android, sans courant stable, par un enseignant-développeur qui n'abandonne jamais.*

@@ -4,7 +4,7 @@
 source "$CORE_DIR/config.sh"
 
 # Liste des modules disponibles (ordre d'affichage)
-MODULES_ORDER="energie calendrier cours eau depenses labotech journal bilan notifications telegram focus workspace drop"
+MODULES_ORDER="energie calendrier cours eau depenses labotech journal bilan notifications telegram focus workspace drop clipboard cheatsheet habits"
 
 charger_module() {
     local module_name="$1"
