@@ -64,4 +64,4 @@ nehemie/
 MIT - Fais-en ce que tu veux, bâtis avec.
 
 ---
-*Construit avec ❤️ sur un téléphone Android, sans courant stable, par un enseignant-développeur qui n'abandonne jamais.*
+*Construit avec ❤️ sur un téléphone Android par un enseignant-développeur qui n'abandonne jamais.*
